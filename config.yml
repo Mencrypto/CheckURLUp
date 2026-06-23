@@ -1,0 +1,10 @@
+environments:
+  - name: production
+    urls:
+      - https://www.google.com
+      - https://api.github.com
+
+  - name: staging
+    urls:
+      - https://staging.example.com
+      - https://staging-api.example.com/health
